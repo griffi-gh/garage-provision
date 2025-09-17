@@ -1,0 +1,17 @@
+[package]
+name = "garage-provision"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tracing = "0.1"
+tracing-subscriber = "0.3"
+serde = { version = "1.0", features = ["derive"] }
+serde_default_utils = { version = "0.3", features = ["inline"] }
+simd-json = { version = "0.16", features = ["serde_impl"] }
+toml = "0.9"
+tokio = { version = "1", features = ["full"] }
+anyhow = "1"
+thiserror = "1"
+ed25519-dalek = "2"
+argh = "0.1"
